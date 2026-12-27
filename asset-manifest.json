@@ -1,12 +1,12 @@
 {
   "files": {
     "main.css": "/static/css/main.31d6cfe0.css",
-    "main.js": "/static/js/main.ba7c9221.js",
+    "main.js": "/static/js/main.f015e349.js",
     "index.html": "/index.html",
-    "main.ba7c9221.js.map": "/static/js/main.ba7c9221.js.map"
+    "main.f015e349.js.map": "/static/js/main.f015e349.js.map"
   },
   "entrypoints": [
     "static/css/main.31d6cfe0.css",
-    "static/js/main.ba7c9221.js"
+    "static/js/main.f015e349.js"
   ]
 }
