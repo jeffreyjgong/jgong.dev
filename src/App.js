@@ -32,15 +32,11 @@ function App() {
       <img src="https://hitwebcounter.com/counter/counter.php?page=17631048&style=0007&nbdigits=5&type=page&initCount=0" title="Counter Widget" Alt="Visit counter For Websites"   border="0" />
       <dl>
         <dt>Sport</dt>
-        <iframe height='160' width='300' frameborder='0' allowtransparency='true' scrolling='no' src='https://www.strava.com/athletes/96339213/activity-summary/28ee508e20e35a9c5b42554ca9824c327a8e4850'></iframe>
-        {/* <dd>- hook it up to the strava API, maybe on a cron job</dd> */}
-        {/* <dd>- (using the strava api) here's how many activities ive done: coming soon on prod<span style={{color: "red"}}>{activities.length}</span></dd> */}
-        <dd>- I used to race for the Yale Triathlon team, I now race with the Golden Gate Triathlon Club in SF</dd>
         <dd>- upcoming races / tris</dd>
           <ul>
-            <li>Ironman 70.3 Santa Cruz - 9/13/26</li>
-            <li>Ironman California - 10/18/26</li>
-            <li>California International Marathon - 12/6/26</li>
+            <li>Ironman 70.3 Norcal - 5/23/27</li>
+            <li>Ironman California - 10/24/27</li>
+            <li>California International Marathon - 12/5/27</li>
           </ul>
         <dd>- finished races / tris</dd>
           <ul>
@@ -62,78 +58,27 @@ function App() {
             <li><a rel="noreferrer" target="_blank" href="https://www.strava.com/activities/18071287824/overview">Napa Valley spring Tri</a> (olympic distance) - 4/11/26: finished in 2:53:54</li>
             <li><a rel="noreferrer" target="_blank" href="https://www.strava.com/activities/18364806950/overview">Wildflower</a> (olympic distance) - 5/3/26: finished in 3:02:59</li>
             <li>Escape from Alcatraz Tri - 6/7/26: finished in 3:05:20</li>
-          </ul>
-        <dd>- races/routes on the bucket list</dd>
-          <ul>
-            <li>Pittsburgh dirty dozen (cycling)</li>
-            <li>crit / cat (cycling)</li>
-            <li>velodrome track (cycling)</li>
-            <li>swim across america (OWS)</li>
-            <li>biathlon</li>
-            <li>trans tahoe relay / tahoe marathon swim</li>
-          </ul>
-        <dd>- trying to get better at </dd>
-          <ul>
-            <li>Surfing (mavericks, winter OB)</li>
-            <li>Snowboarding and skiing</li>
-            <li>skateboarding/longboarding, e.g. a josh neumann-esque bomb on the longboard</li>
-            <li>outdoor climbing</li>
-            <li>swimming and rowing and sailing</li>
-          </ul>
-        <dd>- other sports</dd>
-          <ul>
-            <li>baseball, pitched and played 2nd for college club ball and high school. can switch hit and somewhat switch throw. </li>
-            <li>pole vault, one high school season</li>
-            <li>cornhole. second best cornhole player in college.</li>
-            <li>soccer, IM goalkeeper</li>
-          </ul>
-        <dd>- bikes</dd>
-          <ul>
-            <li>[retired] 2010-2014 Cervelo P2 Rim MK1 "Kellie"</li>
-            <li>2010 Trek Alpha 2.3 "Alpha"</li>
-            <li>Quintana Roo X-PR "Roo"</li>
-            <li>looking for a fixie, a track bike, and a racing road bike to round out the squad</li>
+            <li>Ironman 70.3 Santa Cruz - 9/13/26: DNF (two flats during bike leg)</li>
           </ul>
         <dt>Travel</dt>
-        <dd>- national parks ranking (not set in stone, will adapt as I revisit places) done: 12/63</dd>
+        <dd>- national parks ranking (not set in stone, will adapt as I revisit places) done: 13/64</dd>
           <ol>
             <li>Olympic (Washington)</li>
             <li>Yosemite (California)</li>
+            <li>Zion National Park (Utah)</li>
             <li>Crater Lake (Oregon)</li>
             <li>Lassen Volcanic (California)</li>
+            <li>Grand Canyon (Arizona)</li>
             <li>Joshua Tree National Park (California)</li>
             <li>Pinnacles National Park (California)</li>
-            <li>Grand Canyon (Arizona)</li>
             <li>Volcano National Park (Hawaii)</li>
             <li>New River Gorge (West Virginia)</li>
             <li>Indiana Dunes (Indiana)</li>
             <li>Shenandoah (Virginia)</li>
             <li>Cuyahoga Valley (Ohio)</li>
           </ol>
-        {/* <dd>- countries (15)</dd>
-          <ul>
-            <li>[x] USA</li>
-            <li>[x] Canada</li>
-            <li>[x] Mexico</li>
-            <li>[x] Dominican Republic</li>
-            <li>[x] Ireland</li>
-            <li>[x] China</li>
-            <li>[x] Iceland</li>
-            <li>[x] Germany</li>
-            <li>[x] Czech Republic</li>
-            <li>[x] France</li>
-            <li>[x] Italy</li>
-            <li>[x] Netherlands</li>
-            <li>[x] Spain</li>
-            <li>[x] Vatican City</li>
-            <li>[x] Taiwan</li>
-            <li>[x] Switzerland</li>
-          </ul> */}
         <dt>Research + Pedagogy</dt>
-        <dd>- to add some permanence to my ideas</dd>
-        <dd>- things i would like to explore, see open problems in computational topology</dd>
-        <dd>- arxiv api maybe</dd>
-        <dd>- also taught for <a rel="noreferrer" target="_blank" href="https://yale.learningu.org/teach/teachers/jeffreyjgong/bio.html">Splash</a> on: New/Gonzo Journalism, Heat Equation, and General Relativity</dd>
+        <dd>- taught for <a rel="noreferrer" target="_blank" href="https://yale.learningu.org/teach/teachers/jeffreyjgong/bio.html">Splash</a> on: New/Gonzo Journalism, Heat Equation, and General Relativity</dd>
         <dt>professional</dt>
         <dd>- I'm a part of the second cohort of APMs (Associate Product Managers) at Databricks, working on intelligent Lakehouse storage</dd>
         <dd>- I used to work as a software engineer for [Riot Games, Philadelphia Phillies, Boston Quantum, CarMax, EsurgiBiotech] where I worked on [Rust in-house source control, player development and modeling, API for quantum currency arbitrage, internal tooling, and embedded physical therapy software]</dd>
@@ -143,7 +88,6 @@ function App() {
         <dt>Film</dt>
         <dd>- my <a rel="noreferrer" target="_blank" href="https://letterboxd.com/auteurphile/">letterboxd</a></dd>
         <dt>Books</dt>
-        <dd>- a virtual library of words that meant something to me</dd>
         <dd>- my <a rel="noreferrer" target="_blank" href="https://www.goodreads.com/user/show/181244410-jeffrey-gong">goodreads</a></dd>
         <dt>Typing</dt>
         <dd>- monkeytype <a rel="noreferrer" target="_blank" href="https://monkeytype.com/profile/jeffreyjgong">profile</a> - wpm pr: 181</dd>
